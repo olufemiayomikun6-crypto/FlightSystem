@@ -7,7 +7,7 @@ import java.util.Arrays;
 import java.util.List;
 
 @Controller // Note: Use @Controller for UI, not @RestController
-my class FlightController {
+public class FlightController {
 
     @GetMapping("/")
     public String viewDashboard(Model model) {
